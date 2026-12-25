@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://welingtonsilvah276-svg.github.io/curiosidades-do-universo/sitemap.xml
