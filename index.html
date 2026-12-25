@@ -154,7 +154,7 @@ nav{
 .stat b{display:block;font-family:"Marcellus",serif;font-weight:400;font-size:30px;color:var(--cyan2);line-height:1}
 .stat span{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
 .tools{
-  position:sticky;top:64px;z-index:30;margin:26px 0 8px;
+  margin:26px 0 8px;
   background:rgba(3,15,42,.88);backdrop-filter:blur(14px);
   border:1px solid var(--line);border-radius:18px;padding:14px;
   display:flex;flex-direction:column;gap:12px;
@@ -180,7 +180,7 @@ nav{
 #noResults.show{display:block}
 
 /* ---------- seções e cards ---------- */
-section.collection{padding:44px 0 6px;scroll-margin-top:150px}
+section.collection{padding:44px 0 6px;scroll-margin-top:78px}
 .sec-head{display:flex;align-items:flex-end;gap:18px;flex-wrap:wrap;margin-bottom:8px}
 .sec-num{font-family:"Marcellus",serif;font-size:15px;color:var(--cyan);letter-spacing:.3em}
 .sec-head h2{font-family:"Marcellus",serif;font-weight:400;font-size:clamp(28px,4.6vw,40px);margin:2px 0 0;line-height:1.1}
@@ -274,15 +274,14 @@ footer b{color:var(--silver);font-family:"Marcellus",serif;font-weight:400;lette
 .donate-label{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);font-weight:800;margin:20px 0 10px}
 
 @media (max-width:640px){
-  .nav-in{gap:6px 8px;padding:8px 14px}
+  .nav-in{gap:2px 6px;padding:6px 12px}
   .brand{gap:8px}
-  .brand .orb{width:27px;height:27px}
-  .brand b{font-size:14.5px}
+  .brand .orb{width:24px;height:24px}
+  .brand b{font-size:14px}
   .brand small{display:none}
-  .nav-links a{padding:7px 8px;font-size:13px}
-  .pix-btn{padding:8px 13px;min-height:40px;font-size:13px}
-  .tools{top:96px}
-  section.collection{scroll-margin-top:180px}
+  .nav-links a{padding:6px 7px;font-size:12.5px}
+  .pix-btn{padding:7px 11px;min-height:36px;font-size:12.5px}
+  section.collection{scroll-margin-top:96px}
   .slides{min-height:66svh}
   .slide-txt{padding:22px 18px 96px}
   .car-btn{width:44px;height:44px}
